@@ -1,0 +1,8 @@
+<div class='text-end'><span class='badge bg-primary p-2'>Anda: halo</span></div>
+<div class='text-start'><span class='badge bg-success p-2'>Bot: Halo! Ada yang bisa saya bantu?</span></div>
+<div class='text-end'><span class='badge bg-primary p-2'>Anda: harga br</span></div>
+<div class='text-start'><span class='badge bg-success p-2'>Bot: Maaf, saya tidak mengerti pesan Anda.</span></div>
+<div class='text-end'><span class='badge bg-primary p-2'>Anda: sda</span></div>
+<div class='text-start'><span class='badge bg-success p-2'>Bot: Maaf, saya tidak mengerti pesan Anda.</span></div>
+<div class='text-end'><span class='badge bg-primary p-2'>Anda: hallo</span></div>
+<div class='text-start'><span class='badge bg-success p-2'>Bot: Maaf, saya tidak mengerti pesan Anda.</span></div>
